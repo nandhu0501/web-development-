@@ -1,0 +1,6 @@
+{
+  "name": "LedgerWork — Freelance Earnings Tracker",
+  "description": "Relational SQLite freelance earnings, client, invoice, and payment tracker with monthly income reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
